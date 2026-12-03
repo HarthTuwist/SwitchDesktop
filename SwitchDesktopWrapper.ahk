@@ -1,4 +1,4 @@
-;Set this such that Jumping with Win H and Win J does not make task bar blink in yellow
+﻿;Set this such that Jumping with Win H and Win J does not make task bar blink in yellow
 #WinActivateForce
 ;I am not sure why I am doing this anymore and whether this is necessary
 #InstallKeybdHook
@@ -91,18 +91,24 @@ StopDesktopBackend(windowSelector := "SwitchDesktopCommandWindow ahk_exe powersh
 
 
 ;Keys to switch desktops
+;Use character names so these bindings follow the script's keyboard layout.
+#ö::
 <#f::
     SendDesktopCommand(1)
 return
 
+#ä::
 <#c::
     SendDesktopCommand(2)
 return
 
+#ü::
 <#s::
     SendDesktopCommand(3)
 return
 
+;Win + the Plus key beside U-umlaut on the German keyboard replaces Magnifier.
+#+::
 <#y::
     SendDesktopCommand(4)
 return
@@ -281,6 +287,13 @@ return
 ;*AppsKey::
 ;    Send {RButton down}
 ;return
+
+;The Copilot key sends Win + Shift + F23. Send releases those modifiers
+;for the click so it is a plain right-click at the mouse pointer.
+#+F23::
+    Send, {Click Right}
+    KeyWait, F23
+return
 
 AppsKey::RAlt
 

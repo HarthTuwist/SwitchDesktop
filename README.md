@@ -18,14 +18,18 @@ You might have the problem that keys dont work in administrator approved (with U
 
 #Hotkeys
 
-## Win F
+## Win F or Win Ö
 Jumps to the first(main) desktop
-## Win C
+## Win C or Win Ä
 Jumps to the second desktop
-## Win S
+## Win S or Win Ü
 Jumps to the third desktop
 ## Win Y
 Jumps to the fourth desktop
+## Win + Plus (+) (Not Numpad +)
+Jumps to the fourth desktop, replacing the Windows Magnifier shortcut. Uses only the German keyboard's Plus key beside Ü.
+## Win + Shift + F23 (Copilot key on many laptops)
+Performs a right-click at the mouse pointer (intercepts Win + Shift + F23).
 ## Win K
 Pins the active window, such that it visibile on all desktops
 ## Win Alt K
